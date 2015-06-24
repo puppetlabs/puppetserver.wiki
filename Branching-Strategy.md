@@ -4,7 +4,7 @@ for Puppet Server.  This information is up-to-date as of 2015-05-21.
 ## Puppet Server Branches
 
 Similar to most of the other projects at Puppet Labs, there should generally
-only be two branches that are relevant at all in the puppetlabs github repo:
+only be two branches that are relevant at all in the puppet-server github repo:
 `master` and `stable`.
 
 In the case of Puppet Server, the `stable` branch maps to the 1.x series of
