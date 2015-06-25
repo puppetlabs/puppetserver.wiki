@@ -4,7 +4,7 @@ for Puppet Server.  This information is up-to-date as of 2015-06-25.
 ## Puppet Server Branches
 
 Similar to most of the other projects at Puppet Labs, there should generally
-only be two branches that are relevant at all in the puppet-server github repo:
+only be two branches that are relevant at all in this repository:
 `master` and `stable`.
 
 In the case of Puppet Server, the `stable` branch maps to the 1.x series of
@@ -12,27 +12,23 @@ OSS Puppet Server releases.  These releases are compatible with Puppet 3.x.
 
 The `master` branch maps to the 2.x series of OSS Puppet Server releases.  The
 2.0 release is compatible with Puppet 4.x as part of Puppet Collection 1 (PC1).
-The forthcoming 2.1 release and later are intended to be compatible with Puppet
+The 2.1.0 release and later releases are compatible with Puppet
 3.x and Puppet 4.x.  Puppet 3.x is supported for remote agents only, only Puppet
 4.x satisfies the package dependency between Puppet Server and Puppet.
 
 ## Important Notes About Upcoming Releases
 
-At the time of this writing, we're preparing for the release of OSS 1.1.0 and
-2.1.0.  The two releases are intended to be roughly equivalent to each other
+At the time of this writing, we've recently released 2.1.1 and 1.1.1.  As of now, the
+1.x and 2.x series are roughly equivalent to each other
 in terms of functionality, with the primary differences being around support
-for Puppet 4.x compatibility in Puppet Server 2.1.  The 2.1.0 release will
-include a URL compatibility layer that will allow Puppet 3.x agents to talk to
+for Puppet 4.x compatibility in Puppet Server 2.x.  The 2.1.0 release 
+included a URL compatibility layer that will allow Puppet 3.x agents to talk to
 Puppet Server 2.x.  For more info, see https://tickets.puppetlabs.com/browse/SERVER-526.
-
-The `stable` and `master` branches are essentially frozen with the exception of
-any critical fixes which would otherwise block delivery of the 1.1 and/or
-2.1 releases.
 
 In summary:
 
- * `stable` is for work to be done toward the 1.1 release.
- * `master` is for work to be done toward the 2.1 release.
+ * `stable` is for work to be done toward the next 1.x release
+ * `master` is for work to be done toward the next 2.x release
 
 ## "Normal" branching workflow
 
