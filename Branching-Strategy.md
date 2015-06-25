@@ -1,5 +1,5 @@
 This document attempts to capture the details of our branching strategy
-for Puppet Server.  This information is up-to-date as of 2015-05-21.
+for Puppet Server.  This information is up-to-date as of 2015-06-25.
 
 ## Puppet Server Branches
 
