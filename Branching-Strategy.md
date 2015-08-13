@@ -1,34 +1,24 @@
 This document attempts to capture the details of our branching strategy
-for Puppet Server.  This information is up-to-date as of 2015-06-25.
+for Puppet Server.  This information is up-to-date as of 2015-08-10.
 
 ## Puppet Server Branches
 
-Similar to most of the other projects at Puppet Labs, there should generally
-only be two branches that are relevant at all in this repository:
-`master` and `stable`.
+Puppet Server has 3 branches which align with Puppet Enterprise and Ruby Puppet.
 
-In the case of Puppet Server, the `stable` branch maps to the 1.x series of
-OSS Puppet Server releases.  These releases are compatible with Puppet 3.x.
+* `master` For 2.x development (Ruby Puppet >= 4.3.z)
+* `stable` For 2.x development (Ruby Puppet 4.2.z)
+* `1.x` For 1.x development (Ruby Puppet 3.x)
 
-The `master` branch maps to the 2.x series of OSS Puppet Server releases.  The
-2.0 release is compatible with Puppet 4.x as part of Puppet Collection 1 (PC1).
-The 2.1.0 release and later releases are compatible with Puppet
-3.x and Puppet 4.x.  Puppet 3.x is supported for remote agents only, only Puppet
-4.x satisfies the package dependency between Puppet Server and Puppet.
+### 2.x Series
 
-## Important Notes About Upcoming Releases
+The 2.0 release series is compatible with Puppet 4.x as part of Puppet
+Collection 1 (PC1). The 2.1.0 and later releases are compatible with Puppet 3.x
+for remote agents only, and only Puppet 4.x satisfies the package dependency
+between Puppet Server and Puppet.
 
-At the time of this writing, we've recently released 2.1.1 and 1.1.1.  As of now, the
-1.x and 2.x series are roughly equivalent to each other
-in terms of functionality, with the primary differences being around support
-for Puppet 4.x compatibility in Puppet Server 2.x.  The 2.1.0 release 
-included a URL compatibility layer that will allow Puppet 3.x agents to talk to
-Puppet Server 2.x.  For more info, see https://tickets.puppetlabs.com/browse/SERVER-526.
-
-In summary:
-
- * `stable` is for work to be done toward the next 1.x release
- * `master` is for work to be done toward the next 2.x release
+The 2.1.0 release included a URL compatibility layer that will allow Puppet 3.x
+agents to talk to Puppet Server 2.x.
+For more information, see https://tickets.puppetlabs.com/browse/SERVER-526.
 
 ## "Normal" branching workflow
 
