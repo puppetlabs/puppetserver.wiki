@@ -1,13 +1,12 @@
 This document attempts to capture the details of our branching strategy
-for Puppet Server.  This information is up-to-date as of 2015-11-19.
+for Puppet Server.  This information is up-to-date as of 2016-03-18.
 
 ## Puppet Server Branches
 
 Puppet Server has 4 branches which align with Puppet Enterprise and Ruby Puppet.
 
-* `master` For > 2.2.x development (Puppet "future" releases, TBD)
-* `stable` For 2.2.x development (Ruby Puppet 4.3.x, Puppet Agent 1.3.x, PE 2015.3.x)
-* `2.1.x` For 2.1.x development (no current dev branch in Ruby Puppet - aligned with Ruby Puppet 4.2.3, Puppet Agent 1.2.7, PE 2015.2.z)
+* `master` For 2.4.0 (or greater) development (Puppet future releases, TBD)
+* `stable` For 2.3.x development (Ruby Puppet 4.4.x, Puppet Agent 1.4.x, PE 2016.1.x)
 * `1.x` For 1.x development (Ruby Puppet 3.x, PE 3.8.z)
 
 ### 2.x Series
