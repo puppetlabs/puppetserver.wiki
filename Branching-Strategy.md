@@ -5,8 +5,8 @@ for Puppet Server.  This information is up-to-date as of 2016-03-18.
 
 Puppet Server has 4 branches which align with Puppet Enterprise and Ruby Puppet.
 
-* `master` For 2.4.0 (or greater) development (Puppet future releases, TBD)
-* `stable` For 2.3.x development (Ruby Puppet 4.4.x, Puppet Agent 1.4.x, PE 2016.1.x)
+* `master` For 2.5.0 (or greater) development (Puppet future releases, TBD)
+* `stable` For 2.4.x development (Ruby Puppet 4.5.x, Puppet Agent 1.5.x, PE 2016.2.x)
 * `1.x` For 1.x development (Ruby Puppet 3.x, PE 3.8.z)
 
 ### 2.x Series
