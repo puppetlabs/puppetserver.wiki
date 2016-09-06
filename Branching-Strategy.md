@@ -36,9 +36,9 @@ releases.  Because of the drastic nature of the changes between Puppet 3 and
 Puppet 4, it's possible that we'll need to continue to do both 1.x and 2.x
 releases of Puppet Server for some period of time.
 
-Where there are 4 branches at present, any change which would need to go into all
-4 of the branches (i.e., critical maintenance fix) would need to be done against
+Where there are 3 branches at present, any change which would need to go into all
+3 of the branches (i.e., critical maintenance fix) would need to be done against
 the 1.x branch first.  Merge ups would then need to be done in the following
 sequence:
 
-1.x -> 2.1.x -> stable -> master
+1.x -> stable -> master
