@@ -1,12 +1,12 @@
 This document attempts to capture the details of our branching strategy
-for Puppet Server.  This information is up-to-date as of 2016-09-06.
+for Puppet Server.  This information is up-to-date as of 2017-03-27.
 
 ## Puppet Server Branches
 
 Puppet Server has 3 branches which align with Puppet Enterprise and Ruby Puppet.
 
-* `master` For 2.7.0 (or greater) development (Ruby Puppet future releases >= 4.7.0, exact version TBD)
-* `stable` For 2.6.x development (Ruby Puppet 4.6.x, Puppet Agent 1.6.x, > PE 2016.4.x)
+* `master` For 5.0.0 (or greater) development (Ruby Puppet future releases >= 5.0.0, exact version TBD)
+* `stable` For 2.7.x development (Ruby Puppet 4.6.x+, Puppet Agent 1.6.x+, PE 2017.1.x+)
 * `1.x` For 1.x development (Ruby Puppet 3.x, PE 3.8.z)
 
 ### 2.x Series
@@ -29,16 +29,3 @@ stable branch should be merged up to the master branch at regular intervals.
 
 Most PRs should normally be targeted at the `master` branch, which is where
 feature work will be going on for the next X/Y release.
-
-Ideally, as soon as a new x/major release is shipped (e.g. Puppet Server 2.0),
-that would become the stable branch and there would be no additional planned 1.x
-releases.  Because of the drastic nature of the changes between Puppet 3 and
-Puppet 4, it's possible that we'll need to continue to do both 1.x and 2.x
-releases of Puppet Server for some period of time.
-
-Where there are 3 branches at present, any change which would need to go into all
-3 of the branches (i.e., critical maintenance fix) would need to be done against
-the 1.x branch first.  Merge ups would then need to be done in the following
-sequence:
-
-1.x -> stable -> master
